@@ -8,6 +8,12 @@
 
 ---
 
+## Verify your first connection
+
+After configuring the MCP server and opening a supported provider tab in the same browser profile as the extension, ask the bridge a harmless test question. Confirm that the provider receives the prompt and Antigravity returns the reply. If it stalls, first check the extension, the provider tab, and the server configuration.
+
+[Browse the browser extension](extension/)
+
 ## ✨ Author & Credits
 
 * **Fixed, Enhanced & Maintained by:** **[Shohag Rana Suvo](https://github.com/shohagranasuvo)**
