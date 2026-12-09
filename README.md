@@ -6,6 +6,11 @@
 
 **Use your existing Web AI accounts (Gemini Web, ChatGPT, Claude.ai, DeepSeek) directly inside Google Antigravity IDE & CLI (`agy`) with ZERO manual tab clicking, automatic browser tab launching, and automatic rate-limit model/provider switching!**
 
+
+## Browser status indicator
+
+![The bridge indicator in its paused state on an isolated browser preview](docs/screenshots/status-indicator.png)
+
 ---
 
 ## Verify your first connection
